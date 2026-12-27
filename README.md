@@ -10,6 +10,7 @@ Prev SWE @StackAdapt, SWE @KnowIdea, MLE @Heartwise.ai
 <br/>
 `Python` `JavaScript` `TypeScript` `C#` `CSS` `SQL` `C++`
 <br/>
+
 [portfolio](http://aman-shah.vercel.app) &nbsp;·&nbsp; 
 [linkedin](https://linkedin.com/in/aman-a-shah/) &nbsp;·&nbsp; 
 [youtube](https://www.youtube.com/@theunityguy_yt) &nbsp;·&nbsp; 
