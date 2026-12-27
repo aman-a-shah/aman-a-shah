@@ -5,11 +5,7 @@
 Computer Science & Statistics at the University of Toronto<br/>
 
 9x hackathon winner<br/>
-Making an [Indie Sci-Fi FPS](https://www.youtube.com/@theunityguy_yt) in Unity since 2021  <br/>
-Running a [Game Dev Channel](https://www.youtube.com/@theunityguy_yt) with 6K subscribers, 400K views  
-
-SWE @StackAdapt<br/>
-Prev SWE @KnowIdea, MLE @Heartwise.ai
+Prev SWE @StackAdapt, SWE @KnowIdea, MLE @Heartwise.ai
 
 <br/>
 
